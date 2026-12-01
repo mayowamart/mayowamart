@@ -39,7 +39,7 @@ My focus now is the **whole product lifecycle**, not just one layer of it:
 
 ## 🤝 Let's build something
 
-I'm interested in product development and the full product lifecycle, and always open to a conversation.
+I'm interested in product development and the full product lifecycle, and always open to a conversation. Please reach me on:
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/olumayowamart)
 - 🐦 [X (Twitter)](https://x.com/Olumayowa_Snr)
