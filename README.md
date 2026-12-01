@@ -1,16 +1,35 @@
-## Hi there👋, I'm Mayowa Mart
+## Hi there 👋, I'm Mayowa Mart
 
 <p align="center">
-I build user-first UIs, seamless UX, and clean code that behaves.
+<b>Full-stack &amp; Product Engineer</b><br/>
+I take products from idea to launch, and keep them growing.
 </p>
+
+I build across web, mobile and backend, have led small teams to ship products, and have worked with startups and agencies on everything from client websites to full product suites (web app, mobile app, API and admin dashboard).
+
+My focus now is the **whole product lifecycle**, not just one layer of it:
+
+- 🧭 **Product**: shaping ideas, user flows, UI/UX and priorities
+- 💻 **Frontend**: fast, accessible, polished interfaces
+- 📱 **Mobile**: React Native apps people enjoy using
+- ⚙️ **Backend**: APIs, databases, auth and integrations
+- ☁️ **Cloud & DevOps**: deploying, scaling and keeping things running
+- 🔐 **Security**: auth, MFA/OTP and secure-by-default code
+- 📈 **Growth**: shipping with marketing and sales in mind
 
 ## 🛠️ Tech Stack
 
-**Languages, Frameworks & Libraries:**  
-• `JavaScript` • `TypeScript` • `PHP (basics)` • `React & React Native` • `Next.js` • `TanStack Query (latest)` • `Redux`
+**Languages:** `TypeScript` • `JavaScript` • `SQL` • `HTML/CSS`
 
-**Digging into:**  
-• `Node.js` • `Edge computing and latency optimization` • `Blockchain`
+**Frontend & Mobile:** `React` • `React Native` • `Next.js` • `Redux Toolkit` • `TanStack Query` • `Tailwind CSS` • `Chakra UI` • `Framer Motion` • `Three.js`
+
+**Backend & Data:** `Node.js` • `Express` • `NestJS` • `PostgreSQL` • `Prisma` • `Sequelize` • `TypeORM` • `MongoDB` • `Redis`
+
+**Auth & Security:** `JWT` • `NextAuth` • `OTP / 2FA` • `Okta MFA`
+
+**Cloud & Tools:** `Vercel` • `Netlify` • `Cloudinary` • `Git & GitHub` • `Swagger`
+
+**Currently deepening:** cloud infrastructure, system design, security and product management.
 
 ## 📈 GitHub Stats
 
@@ -18,9 +37,11 @@ I build user-first UIs, seamless UX, and clean code that behaves.
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=olu-martins&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
-## 🤝 I'm excited about new ideas, let's connect!
+## 🤝 Let's build something
 
-- 💼 [LinkedIn](https://linkedin.com/in/olumayowa-olukayode-1532171b2)   
+Open to full-stack and product engineering roles, and to collaborating on products that matter.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/olumayowamart)
 - 🐦 [X (Twitter)](https://x.com/Olumayowa_Snr)
 
 Thanks for stopping by 🚀
