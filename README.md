@@ -34,7 +34,7 @@ My focus now is the **whole product lifecycle**, not just one layer of it:
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=olu-martins&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayowamart&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ## 🤝 Let's build something
