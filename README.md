@@ -39,7 +39,7 @@ My focus now is the **whole product lifecycle**, not just one layer of it:
 
 ## 🤝 Let's build something
 
-Open to full-stack and product engineering roles, and to collaborating on products that matter.
+I'm interested in product development and the full product lifecycle, and always open to a conversation.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/olumayowamart)
 - 🐦 [X (Twitter)](https://x.com/Olumayowa_Snr)
