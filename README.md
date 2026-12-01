@@ -1,4 +1,4 @@
-## Hi there 👋, I'm Mayowa Mart
+## Hi there 👋, I'm Olumayowa Mart
 
 <p align="center">
 <b>Full-stack &amp; Product Engineer</b><br/>
